@@ -7,7 +7,7 @@ An end-to-end data analysis project examining **49,222 transactional e-commerce 
 
 ## Tools & Skills Used
 * **Microsoft Excel:** Data inspection, duplicate removal, blank checks, and financial column validation (`Sales` vs. `OrderValue`).
-* **MySQL:** Database creation, CSV ingestion, and analytical querying using aggregations, `CASE` statements, and `GROUP BY`Window Functions (`DENSE_RANK`), and Star Schema modeling (Fact_Orders, Dim_Customers).
+* **MySQL:** Database creation, CSV ingestion, and analytical querying using aggregations, `CASE` statements, and `GROUP BY`Window Functions (`DENSE_RANK`), and Star Schema modeling (`Fact_Orders`, `Dim_Customers`).
 * **Power BI & DAX:** Data modeling, custom DAX measures (`Completed Sales`, `Return Cancel Rate %`), and interactive executive dashboarding.
 
 ## Key Business Insights
